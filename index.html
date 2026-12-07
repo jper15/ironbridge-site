@@ -11,10 +11,9 @@
 <meta property="og:url" content="https://ironbridgetms.com/">
 <meta name="theme-color" content="#14202B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160'%3E%3Crect width='200' height='160' fill='%2314202B'/%3E%3Cg stroke='%23F2B544' stroke-width='6'%3E%3Cline x1='52' y1='38' x2='52' y2='78'/%3E%3Cline x1='76' y1='21' x2='76' y2='78'/%3E%3Cline x1='100' y1='15' x2='100' y2='78'/%3E%3Cline x1='124' y1='21' x2='124' y2='78'/%3E%3Cline x1='148' y1='38' x2='148' y2='78'/%3E%3C/g%3E%3Cpath d='M20 80 Q100 -50 180 80' fill='none' stroke='%23F2B544' stroke-width='13'/%3E%3Crect y='77' width='200' height='9' fill='%23F2B544'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --navy:#14202B; --navy2:#1C2B3A; --copper:#F2B544; --copperD:#9A6200; --paper:#F3F5F8; --surface:#FFFFFF;
   --bg:var(--paper); --text:#14202B; --muted:#4A5A6A; --line:#DCE2EA; --card:var(--surface);
@@ -77,6 +76,7 @@ header{position:sticky;top:0;z-index:20;background:var(--navy);border-bottom:1px
 .hero .wrap{display:block}
 .hero .hero-grid{width:100%}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.vsum{max-width:900px;margin:14px auto 0;text-align:left;font-size:16px;color:var(--muted)}.vsum summary{cursor:pointer;font-weight:600;color:#fff;padding:6px 0}.vsum p{margin:8px 0 0;line-height:1.55}
 .note{font-size:15px;color:var(--muted);margin-top:16px}
 
 /* sample load board, same look as the app */
@@ -215,9 +215,11 @@ footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-si
       <h2>A short look at Ironbridge</h2>
       <p class="lead">A quick walk through the system, from a new load to a paid invoice.</p>
       <div class="video has-video" id="video-slot"><video controls playsinline preload="metadata" poster="video-poster.jpg?v=3" aria-label="Ironbridge TMS walkthrough: rate confirmation, loads, invoices, settlements, fuel and reports"><source src="ironbridge-overview.mp4" type="video/mp4"></video></div>
+      <details class="vsum"><summary>Read a text summary of this video</summary><p>The video has no sound. It follows one load through Ironbridge: a rate confirmation is scanned and the load fills in, the load is dispatched on the load board, the delivered load becomes an invoice, the driver's settlement is built from that load, and fuel and reports are shown on the way. It runs about 100 seconds and uses made-up sample data.</p></details>
       <h3 style="margin-top:56px">The driver app</h3>
       <p class="lead">Sign in, fuel on the route, mark delivered, scan the POD, truck papers and settlements, all from the driver's phone.</p>
       <div class="video has-video" id="driver-video"><video controls playsinline preload="metadata" poster="driver-poster.jpg?v=3" aria-label="Ironbridge driver app: sign in, fuel on the route, delivered, POD scan, truck papers and settlements"><source src="ironbridge-driver-app.mp4?v=3" type="video/mp4"></video></div>
+      <details class="vsum"><summary>Read a text summary of this video</summary><p>The video has no sound. It shows the driver app on a phone: the driver signs in, sees fuel on the route, marks a load delivered, scans the proof of delivery (POD), looks at truck papers and reads a settlement. It runs about 70 seconds and uses made-up sample data.</p></details>
     </div>
   </section>
 </div>
@@ -276,7 +278,7 @@ footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-si
   <div class="wrap center">
     <p class="eyebrow">Pricing</p>
     <h2>Pay for the modules you use</h2>
-    <p class="lead">There is no long list of tiers to decode. You choose the modules your company needs, and each has its own monthly price. Ask us for the current prices and we will send them the same day.</p>
+    <p class="lead">There is no long list of tiers to decode. You choose the modules your company needs, and each has its own monthly price. Ask us for the current prices.</p>
     <div class="price-card">
       <h3>What you can expect</h3>
       <ul>
