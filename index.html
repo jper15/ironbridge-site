@@ -133,6 +133,17 @@ header{position:sticky;top:0;z-index:20;background:var(--navy);border-bottom:1px
 .price-card li{display:flex;gap:10px;color:var(--text);font-size:17px}
 .price-card li:before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--copper);margin-top:10px}
 .cta{border-top:1px solid rgba(255,255,255,.12)}
+.demo-box{max-width:600px;margin:0 auto;background:var(--navy2);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:28px}
+.demo-box h2{margin:6px 0 8px}.demo-box .lead{font-size:16px;margin:0 0 18px}
+.demo-box label{display:block;font-size:13px;color:#aebccc;margin:14px 0 5px}.demo-box .opt{color:#7d8ea1}
+.demo-box input,.demo-box select,.demo-box textarea{width:100%;box-sizing:border-box;background:#0f1923;border:1px solid #2f4152;border-radius:8px;padding:11px 12px;color:#eef3f8;font:400 16px/1.3 var(--body)}
+.demo-box input:focus,.demo-box select:focus,.demo-box textarea:focus{outline:2px solid #F2B544;outline-offset:1px}
+.demo-box small{display:block;font-size:12px;color:#7d8ea1;margin-top:4px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.f2{grid-template-columns:1fr;gap:0}}
+.demo-box .btn{width:100%;margin-top:20px}.demo-box .fine{font-size:12px;color:#8fa1b4;line-height:1.5;margin:12px 0 0}.demo-box .fine a{color:#F2B544}
+.demo-box .err{color:#ff9d9d}.hp{position:absolute;left:-5000px;height:0;overflow:hidden}
+.demo-ok{background:#12301f;border:1px solid #1f5a38;border-radius:10px;padding:16px;color:#cdeed9;margin-top:6px}
+
 footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-size:15px}
 .foot{display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .foot nav{display:flex;gap:18px;flex-wrap:wrap}
@@ -154,7 +165,7 @@ footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-si
       <a class="hide-sm" href="#features">What it does</a>
       <a class="hide-sm" href="#modules">Modules</a>
       <a class="hide-sm" href="#pricing">Pricing</a>
-      <a class="btn" href="mailto:sales@ironbridgetms.com?subject=Ironbridge%20TMS%20demo%20request&body=Company%20name%3A%0AMC%20/%20DOT%20number%3A%0ACompany%20website%3A%0AYour%20name%20and%20role%3A%0APhone%3A%0ANumber%20of%20trucks%3A%0AWhat%20you%20use%20today%20to%20dispatch%20and%20invoice%3A%0AWhat%20you%20would%20like%20to%20see%3A">Request a demo</a>
+      <a class="btn" href="#demo">Request a demo</a>
     </nav>
   </div>
 </header>
@@ -169,7 +180,7 @@ footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-si
       <h1>Run the whole carrier from <em>one screen.</em></h1>
       <p class="lead">Ironbridge follows a load from the rate confirmation to the invoice to the driver settlement. Fuel, IFTA and QuickBooks plug in when you need them. It was built by a trucking company, for trucking companies.</p>
       <div class="cta-row">
-        <a class="btn" href="mailto:sales@ironbridgetms.com?subject=Ironbridge%20TMS%20demo%20request&body=Company%20name%3A%0AMC%20/%20DOT%20number%3A%0ACompany%20website%3A%0AYour%20name%20and%20role%3A%0APhone%3A%0ANumber%20of%20trucks%3A%0AWhat%20you%20use%20today%20to%20dispatch%20and%20invoice%3A%0AWhat%20you%20would%20like%20to%20see%3A">Request a demo</a>
+        <a class="btn" href="#demo">Request a demo</a>
         <a class="btn ghost" href="#video">Watch the video</a>
       </div>
       <p class="note">Every demo is a short call with a person, so we can show you what fits your carrier. Questions first? Write to <a href="mailto:sales@ironbridgetms.com">sales@ironbridgetms.com</a> and a person answers.</p>
@@ -291,19 +302,30 @@ footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-si
       </ul>
       <div class="cta-row" style="margin-top:28px">
         <a class="btn" href="mailto:sales@ironbridgetms.com?subject=Ironbridge%20TMS%20pricing">Ask for pricing</a>
-        <a class="btn ghost" href="mailto:sales@ironbridgetms.com?subject=Ironbridge%20TMS%20demo%20request&body=Company%20name%3A%0AMC%20/%20DOT%20number%3A%0ACompany%20website%3A%0AYour%20name%20and%20role%3A%0APhone%3A%0ANumber%20of%20trucks%3A%0AWhat%20you%20use%20today%20to%20dispatch%20and%20invoice%3A%0AWhat%20you%20would%20like%20to%20see%3A">Request a demo</a>
+        <a class="btn ghost" href="#demo">Request a demo</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="cta dark">
-  <div class="wrap center">
-    <h2>Ready to see it with your own loads?</h2>
-    <p class="lead">Tell us about your carrier and we will set up a short call and walk you through it, using your kind of loads.</p>
-    <div class="cta-row" style="justify-content:center">
-      <a class="btn" href="mailto:sales@ironbridgetms.com?subject=Ironbridge%20TMS%20demo%20request&body=Company%20name%3A%0AMC%20/%20DOT%20number%3A%0ACompany%20website%3A%0AYour%20name%20and%20role%3A%0APhone%3A%0ANumber%20of%20trucks%3A%0AWhat%20you%20use%20today%20to%20dispatch%20and%20invoice%3A%0AWhat%20you%20would%20like%20to%20see%3A">Request a demo</a>
-      <a class="btn ghost" href="mailto:sales@ironbridgetms.com">Talk to us</a>
+<section class="cta dark" id="demo">
+  <div class="wrap">
+    <div class="demo-box">
+      <p class="eyebrow">Request a demo</p>
+      <h2>Tell us about your carrier</h2>
+      <p class="lead">Every demo is a short call with a person, using your kind of loads. We will write back within one business day to set a time.</p>
+      <form id="demoForm" novalidate>
+        <div class="f2"><div><label for="df-name">Your name</label><input id="df-name" name="name" autocomplete="name" required maxlength="80"></div><div><label for="df-role">Your role</label><input id="df-role" name="role" autocomplete="organization-title" maxlength="80"></div></div>
+        <div class="f2"><div><label for="df-email">Email</label><input id="df-email" name="email" type="email" autocomplete="email" required maxlength="120"></div><div><label for="df-phone">Phone</label><input id="df-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div></div>
+        <label for="df-company">Company name</label><input id="df-company" name="company" autocomplete="organization" required maxlength="120">
+        <div class="f2"><div><label for="df-mcdot">MC or DOT number</label><input id="df-mcdot" name="mcdot" required maxlength="40"><small>We check this before the call.</small></div><div><label for="df-website">Company website</label><input id="df-website" name="website" maxlength="120"></div></div>
+        <div class="f2"><div><label for="df-trucks">Trucks</label><select id="df-trucks" name="trucks"><option value="">Choose</option><option>1 to 5</option><option>6 to 10</option><option>11 to 25</option><option>26 to 50</option><option>51 or more</option></select></div><div><label for="df-uses">What do you use today?</label><select id="df-uses" name="uses"><option value="">Choose</option><option>Spreadsheets</option><option>Spreadsheets + QuickBooks</option><option>Another TMS</option><option>Paper and email</option></select></div></div>
+        <label for="df-want">What would you most like to see? <span class="opt">(optional)</span></label><textarea id="df-want" name="want" rows="3" maxlength="1000"></textarea>
+        <div class="hp" aria-hidden="true"><label for="df-hp">Leave this empty</label><input id="df-hp" name="hp" tabindex="-1" autocomplete="off"></div>
+        <button class="btn" type="submit" id="df-go">Request a demo</button>
+        <p class="fine" id="df-msg" role="status" aria-live="polite">Your details go only to Ironbridge, to arrange the call. No account is created and nothing is sent to you until we write back. Prefer email? <a href="mailto:sales@ironbridgetms.com">sales@ironbridgetms.com</a></p>
+      </form>
+      <div class="demo-ok" id="df-ok" hidden><b>Thanks.</b> We have your request and will write to <span id="df-to"></span> within one business day.</div>
     </div>
   </div>
 </section>
@@ -321,6 +343,15 @@ footer{background:#0C141C;color:rgba(255,255,255,.75);padding-block:36px;font-si
     </nav>
   </div>
 </footer>
+<script>
+(function(){var f=document.getElementById('demoForm');if(!f)return;var msg=document.getElementById('df-msg'),go=document.getElementById('df-go'),orig=msg.innerHTML;
+f.addEventListener('submit',function(e){e.preventDefault();var d={};new FormData(f).forEach(function(v,k){d[k]=v});
+if(!d.name||!d.company||!d.mcdot||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email||'')){msg.className='fine err';msg.textContent='Please fill in your name, a valid email, your company and your MC or DOT number.';return}
+go.disabled=true;go.textContent='Sending...';msg.className='fine';msg.innerHTML=orig;
+fetch('https://my.ironbridgetms.com/__demo-request',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().catch(function(){return{ok:false}})}).then(function(j){
+if(j&&j.ok){f.hidden=true;document.getElementById('df-to').textContent=d.email;document.getElementById('df-ok').hidden=false}else{throw new Error(j&&j.error||'')}
+}).catch(function(err){go.disabled=false;go.textContent='Request a demo';msg.className='fine err';msg.textContent=(err&&err.message)||'We could not send that. Please email sales@ironbridgetms.com.'})});})();
+</script>
 <script>try{document.getElementById('yr').textContent=new Date().getFullYear()}catch(e){}</script>
 </body>
 </html>
